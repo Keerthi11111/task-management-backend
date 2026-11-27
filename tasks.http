@@ -1,0 +1,26 @@
+
+@baseUrl = http://localhost:5185
+
+### 1. GET - View all tasks
+GET {{baseUrl}}/api/tasks
+
+### 2. POST - Add a task
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Learn React integration",
+  "isCompleted": false
+}
+
+### 3. PUT - Update task ID 2
+PUT {{baseUrl}}/api/tasks/2
+Content-Type: application/json
+
+{
+  "title": "Learn ASP.NET Core Web API",
+  "isCompleted": true
+}
+
+### 4. DELETE - Delete task ID 1
+DELETE {{baseUrl}}/api/tasks/1
